@@ -1,7 +1,8 @@
 ## Hi there 👋
 # Hi, I'm Siddharth Singh Sengar
 
-Full-stack developer (MERN, Next.js, TypeScript) | Building RAG/LLM apps | Targeting SDE roles
+Full-stack developer (, Next.js, TypeScript) python
+| Building RAG/LLM apps | Targeting SDE roles
 
 ## Tech
 JavaScript · TypeScript · React · Next.js · Node.js · MongoDB · Docker · AWS · LangChain
