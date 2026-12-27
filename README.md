@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Siddharth%20Singh%20Sengar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer%20%7C%20MERN%20%7C%20Python%20%7C%20Algo-Trading&descAlignY=58&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Siddharth%20Singh%20Sengar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20and%20AI%20Engineer%20%7C%20MERN%20%7C%20Python%20%7C%20Algo-Trading&descAlignY=58&descSize=18)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full-Stack+%26+AI+Engineer;MERN+Stack+%7C+Python+%7C+FastAPI;Building+AI+Agents+%26+RAG+Systems;Algo-Trading+with+C%2B%2B)](https://git.io/typing-svg)
 
