@@ -7,7 +7,7 @@ Full-stack developer (, Next.js, TypeScript) python
 
 
 ## Tech
-JavaScript · TypeScript · React · Next.js · Node.js · MongoDB · Docker · AWS · LangChain · Python · FastAPI · C++
+MERN Stack · JavaScript · TypeScript · React · Next.js · Node.js · MongoDB · Docker · AWS · LangChain · Python · FastAPI · C++
 
 
 ## Featured Projects
@@ -31,6 +31,7 @@ JavaScript · TypeScript · React · Next.js · Node.js · MongoDB · Docker · 
 - **LeetCode**: https://leetcode.com/u/sidpratap3456/
 
 ## Skills
+![MERN Stack](https://img.shields.io/badge/MERN_Stack-000000?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
