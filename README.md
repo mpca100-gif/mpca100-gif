@@ -62,11 +62,8 @@ MERN Stack · JavaScript · TypeScript · React · Next.js · Node.js · MongoDB
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mpca100-gif&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mpca100-gif&layout=compact&theme=tokyonight)
-![GitHub Streak](https://streak-stats.demolab.com/?user=mpca100-gif&theme=tokyonight)
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mpca100-gif&theme=tokyo-night)
+## 📊 Total Contributions
+![Total Contributions](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mpca100-gif&theme=tokyonight)
 
 
 ## 📫 Contact
