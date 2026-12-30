@@ -104,7 +104,7 @@ I build **full-stack web applications, AI products and data-driven tools** — f
 
 
 
-<img src="https://streak-stats.demolab.com?user=mpca100-gif&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+**Total Contributions: 116**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mpca100-gif&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
 
