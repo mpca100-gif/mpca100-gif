@@ -51,7 +51,8 @@ I build **full-stack web applications, AI products and data-driven tools** — f
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Backend & Databases**
+**Backend & Databases**![MERN Stack](https://img.shields.io/badge/MERN_Stack-47A248?style=for-the-badge)
+
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
