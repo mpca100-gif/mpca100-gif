@@ -77,16 +77,16 @@ I build **full-stack web applications, AI products and data-driven tools** — f
 
 | Project | What it does | Highlights |
 | :--- | :--- | :--- |
-| **[Python Task Automation Toolkit](https://github.com/mpca100-gif/python-task-automation-toolkit)** | Automates everyday file, data and reporting tasks. | Python · Automation · Productivity |
-| **[Python API Health Monitor](https://github.com/mpca100-gif/python-api-health-monitor)** | Checks API availability, response times and health status. | Python · APIs · Monitoring |
+| **[Python File Organiser](https://github.com/mpca100-gif/python-file-organiser)** | Safely organises a folder into Documents, Images, Audio, Video, Archives and Code. | Python · CLI · Automation |
+| **[Python Password Strength Checker](https://github.com/mpca100-gif/python-password-strength-checker)** | Scores passwords with entropy, pattern checks and crack-time estimates. | Python · Security · CLI |
 | **[Spotter Fuel Route](https://github.com/mpca100-gif/spotter-fuel-route)** | Plans cost-optimal fuel stops along a driving route. | Django · OSRM · OpenStreetMap |
 
 ### 📊 Data Analytics Projects
 
 | Project | What it does | Highlights |
 | :--- | :--- | :--- |
-| **[Sales Data Analytics Dashboard](https://github.com/mpca100-gif/sales-data-analytics-dashboard)** | Analyses sales trends, revenue and product performance. | Pandas · Visualisation · Insights |
-| **[Customer Churn Data Analysis](https://github.com/mpca100-gif/customer-churn-data-analysis)** | Explores churn patterns and the factors behind customer loss. | EDA · Pandas · Seaborn |
+| **[Data Analytics — Sales Insights](https://github.com/mpca100-gif/data-analytics-sales-insights)** | Cleans retail sales data and analyses revenue, top products and monthly trends. | Python · Pandas · Matplotlib |
+| **[Data Analytics — Customer Churn](https://github.com/mpca100-gif/data-analytics-customer-churn)** | Analyses churn by contract, tenure and payment method. | Python · Pandas · EDA |
 
 ### 🤖 AI & Full-Stack Projects
 
