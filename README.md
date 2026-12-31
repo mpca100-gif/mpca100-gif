@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile banner](assets/banner-mern.svg)
+![Profile banner](assets/banner-mern.svg?v=2)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Building+AI-powered+products;Python+%7C+FastAPI+%7C+React+%7C+TypeScript;Turning+data+into+decisions" alt="Typing introduction" />
 
@@ -30,7 +30,7 @@ I build **full-stack web applications, AI products and data-driven tools** — f
 | Qualification |
 | :--- |
 | **BCA** — Bachelor of Computer Applications |
-| **MCA** — Master of Computer Applications |
+| **MCA** — Master of Computer Applications  - Graduated 2026 |
 
 ## 🛠️ Skills
 
