@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-mpca100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpca100@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=mpca100-gif&style=for-the-badge&color=2563eb)](https://github.com/mpca100-gif)
 
-**Full-Stack & AI Engineer** &nbsp;·&nbsp; 📍 Gurugram, India &nbsp;·&nbsp; 🎓 **BCA · MCA — Graduated 2026**
+**Full-Stack & AI Engineer** ₿ 📈 🚀 🌕 &nbsp;·&nbsp; 📍 Gurugram, India &nbsp;·&nbsp; 🎓 **BCA · MCA — Graduated 2026**
 
 *I build useful, polished software — from AI products and production APIs to data-driven tools.*
 
