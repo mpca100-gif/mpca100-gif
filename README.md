@@ -124,3 +124,10 @@ I build **full-stack web applications, AI products and data-driven tools** — f
 
 
 </div>
+
+
+<div align="center">
+
+![Full-Stack, AI and Data — let's build something useful](assets/tech-footer-banner.svg)
+
+</div>
