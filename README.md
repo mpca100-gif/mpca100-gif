@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-mpca100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpca100@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=mpca100-gif&style=for-the-badge&color=2563eb)](https://github.com/mpca100-gif)
 
-**Gurugram, India** · Open to building useful, polished software
+**Gurugram, India** · **Full-Stack & AI Engineer** ₿ 📈 🚀 🌕 · Open to building useful, polished software
 
 </div>
 
