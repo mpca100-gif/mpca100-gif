@@ -18,7 +18,7 @@
 <g font-family="Consolas, monospace" font-size="20">
 <text x="872" y="158" fill="#7dd3fc">const idea = build();</text>
 <text x="872" y="190" fill="#e2e8f0">ship(idea, { quality });</text>
-<text x="872" y="222" fill="#2dd4bf">// learn • iterate • grow</text>
+<text x="872" y="222" fill="#2dd4bf">// learn • iterate</text>
 </g></g>
 <rect x="70" y="262" width="180" height="5" rx="3" fill="url(#accent)"/>
 </svg>
